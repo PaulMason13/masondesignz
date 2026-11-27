@@ -112,6 +112,7 @@ section[id]{scroll-margin-top:72px}
 .calendar-shot img{border-radius:10px}
 .case__foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px 28px;margin-top:44px;padding-top:28px;border-top:2px solid var(--gold)}
 .case__quote{font:800 clamp(1.5rem,4.6vw,2.2rem)/1.1 var(--display);font-stretch:80%;margin:0;max-width:22ch}
+.case__self{margin:clamp(1.5rem,4vw,2.5rem) 0 0;padding:1rem 1.25rem;border-left:4px solid var(--royal);background:#fff;border-radius:0 12px 12px 0;max-width:62ch;font-size:1.05rem;line-height:1.55}
 
 /* Generic blocks */
 .block{padding:64px 0}

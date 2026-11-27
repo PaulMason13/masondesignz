@@ -30,7 +30,7 @@
     b.querySelector("img").src = f.ads[0];
     b.querySelector("img").alt = f.name + " family ad";
     b.querySelector(".folder__name").textContent = f.name;
-    b.querySelector(".folder__count").textContent = f.total + " ads";
+    b.querySelector(".folder__count").textContent = "1 example of " + f.total + " ads";
     b.addEventListener("click", function () {
       document.getElementById("viewer-title").textContent = f.name + " family";
       track.innerHTML = "";
@@ -39,7 +39,7 @@
         fig.innerHTML = '<img alt=""><figcaption></figcaption>';
         fig.querySelector("img").src = src;
         fig.querySelector("img").alt = f.name + " family ad " + (i + 1);
-        fig.querySelector("figcaption").textContent = (i + 1) + " of " + f.total;
+        fig.querySelector("figcaption").textContent = "One example of the " + f.total + " ads I designed for the " + f.name + " family";
         track.appendChild(fig);
       });
       if (viewer.showModal) viewer.showModal(); else viewer.setAttribute("open", "");

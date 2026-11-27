@@ -67,6 +67,13 @@
     document.querySelectorAll(".folder").forEach(function (b) { tilt(b, b.querySelector(".folder__stack"), 12); });
   }
 
+  // Consultation times: limit pickers to the next 7 days
+  (function () {
+    function local(d) { d = new Date(d.getTime() - d.getTimezoneOffset() * 60000); return d.toISOString().slice(0, 16); }
+    var now = new Date(), max = new Date(now.getTime() + 7 * 864e5);
+    document.querySelectorAll('.times input[type="datetime-local"]').forEach(function (el) { el.min = local(now); el.max = local(max); });
+  })();
+
   // Draft preview: the form only sends once the site is on Netlify
   if (!/netlify\.app$|masondesignz/.test(location.hostname)) {
     document.querySelector(".form").addEventListener("submit", function (e) {

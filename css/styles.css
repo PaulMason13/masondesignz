@@ -305,3 +305,4 @@ legend{font-weight:700;font-size:.98rem;margin-bottom:8px;padding:0}
 .times__hint{color:var(--slate);font-size:.95rem;margin:0 0 10px}
 .times input{min-height:48px}
 .form fieldset.times{display:block}
+.pricing__amount .pricing__cents{color:var(--royal);font-size:.4em;vertical-align:1.05em;margin:0 0 0 2px}
